@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope, FaDownload } from 'react-icons/fa';
-import myImage from '../assets/images/MY PIC - Copy.jpeg';
+import myImage from '../assets/images/myImage.png';
 
 const Hero = () => {
   const [text, setText] = useState('');
@@ -41,23 +41,13 @@ const Hero = () => {
   }, []);
 
   const handleDownloadCV = () => {
-    const cvContent = `Sanyu Gloria - Frontend Developer
-Contact: sanyugloria@email.com
-Location: Uganda
-
-Skills: React, JavaScript, HTML/CSS, Git, Firebase, REST APIs
-
-Experience:
-- Frontend Developer with focus on responsive web applications
-- Built multiple projects including stock management systems`;
-
-    const blob = new Blob([cvContent], { type: 'text/plain' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'Sanyu_Gloria_CV.txt';
-    a.click();
-    URL.revokeObjectURL(url);
+    const link = document.createElement('a');
+    link.href = '/Gloria_Sanyu_CV.pdf';
+    link.download = 'Gloria_Sanyu_CV.pdf';
+    link.target = '_blank';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   const scrollToSection = (sectionId) => {
@@ -132,13 +122,31 @@ Experience:
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.7 }}
           >
-            <a href="https://github.com/Sanyu-Gloria22" target="_blank" rel="noopener noreferrer">
+            {/* GitHub - opens in new tab */}
+            <a 
+              href="https://github.com/Sanyu-Gloria22" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
               <FaGithub />
             </a>
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            
+            {/* LinkedIn - opens in new tab */}
+            <a 
+              href="https://linkedin.com/in/sanyu-gloria" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
               <FaLinkedin />
             </a>
-            <a href="mailto:sanyugloria@email.com">
+            
+            {/* Email - opens default email client */}
+            <a 
+              href="mailto:sanyu@gloria243@gmail.com"
+              aria-label="Email"
+            >
               <FaEnvelope />
             </a>
           </motion.div>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import myImage from '../assets/images/SG.jpeg';
+import myImage from '../assets/images/No Background pic of me.png';
 
 const About = () => {
   return (
