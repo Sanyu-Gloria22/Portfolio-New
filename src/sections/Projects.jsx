@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 
@@ -86,8 +85,8 @@ const Projects = () => {
                 <div className="featured-badge">🌟 Featured</div>
               )}
               <div className="project-image">
-                <img 
-                  src={project.image} 
+                <img
+                  src={project.image}
                   alt={project.title}
                   onError={(e) => {
                     e.target.src = `https://via.placeholder.com/400x250/800020/ffffff?text=${encodeURIComponent(project.title)}`;

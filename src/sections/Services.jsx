@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { FaLaptopCode, FaMobileAlt, FaPalette, FaRocket, FaChartLine } from 'react-icons/fa';
 
@@ -41,7 +40,7 @@ const Services = () => {
           viewport={{ once: true }}
           className="section-header"
         >
-          <h2>Services I Offer</h2>
+          <h2>What I Do</h2>
           <div className="underline"></div>
           <p>What I can do for you</p>
         </motion.div>

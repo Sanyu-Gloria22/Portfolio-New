@@ -24,6 +24,12 @@
   align-items: center;
 }
 
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
 .logo {
   font-size: 1.8rem;
   font-weight: 700;
@@ -90,6 +96,27 @@
   box-shadow: 0 10px 25px rgba(128, 0, 32, 0.5);
 }
 
+.theme-toggle {
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-2px);
+  border-color: #800020;
+  color: #a52a2a;
+  box-shadow: 0 8px 20px rgba(128, 0, 32, 0.25);
+}
+
 .menu-icon {
   display: none;
   font-size: 1.8rem;
@@ -134,5 +161,28 @@
 
   .menu-icon {
     display: block;
+  }
+}
+
+html[data-theme='light'] .navbar.scrolled {
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 5px 20px rgba(128, 0, 32, 0.12);
+}
+
+html[data-theme='light'] .logo span:first-child,
+html[data-theme='light'] .nav-links li a,
+html[data-theme='light'] .menu-icon {
+  color: #191114;
+}
+
+html[data-theme='light'] .theme-toggle {
+  background: #ffffff;
+  border-color: rgba(128, 0, 32, 0.18);
+  color: #800020;
+}
+
+@media (max-width: 768px) {
+  html[data-theme='light'] .nav-menu {
+    background: rgba(255, 255, 255, 0.98);
   }
 }

@@ -1,11 +1,12 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope, FaDownload } from 'react-icons/fa';
 import myImage from '../assets/images/myImage.png';
 
+const roles = ['Frontend Developer'];
+
 const Hero = () => {
   const [text, setText] = useState('');
-  const roles = ['Frontend Developer'];
 
   useEffect(() => {
     let currentRoleIndex = 0;
@@ -50,13 +51,6 @@ const Hero = () => {
     document.body.removeChild(link);
   };
 
-  const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <section id="home" className="hero-new">
       <div className="hero-new-container">
@@ -90,7 +84,7 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
           >
-            I'm a <span className="gradient-text-new">{text}</span>
+            I am a <span className="gradient-text-new">{text}</span>
             <span className="cursor-new">|</span>
           </motion.div>
 
@@ -100,9 +94,9 @@ const Hero = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
           >
-            Passionate frontend developer focused on building responsive, user-friendly, 
-            and interactive applications. I love solving problems, creating clean interfaces, 
-            and continuously learning modern technologies.
+            I build responsive, accessible and user-friendly web applications 
+            using React, JavaScript and modern web technologies. I'm passionate 
+            about solving real-world problems through clean and maintainable code.
           </motion.p>
 
           <motion.div 

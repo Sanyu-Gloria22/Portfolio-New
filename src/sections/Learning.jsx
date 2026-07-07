@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { FaReact, FaNodeJs, FaDatabase, FaLock, FaSync, FaPaintBrush } from 'react-icons/fa';
 

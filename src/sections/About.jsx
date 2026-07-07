@@ -1,6 +1,5 @@
-import React from 'react';
 import { motion } from 'framer-motion';
-import myImage from '../assets/images/No Background pic of me.png';
+import MyPic from '../assets/images/MyPic.JPG';
 
 const About = () => {
   return (
@@ -26,7 +25,7 @@ const About = () => {
             className="about-image"
           >
             <img 
-              src={myImage} 
+              src={MyPic} 
               alt="Sanyu Gloria" 
               className="profile-image"
             />
@@ -55,7 +54,7 @@ const About = () => {
             
             <div className="about-stats">
               <div className="stat">
-                <h3>3+</h3>
+                <h3>5+</h3>
                 <p>Projects Completed</p>
               </div>
               <div className="stat">
