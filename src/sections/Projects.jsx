@@ -49,7 +49,7 @@ const projects = [
     technologies: ['React', 'Framer Motion', 'CSS3', 'EmailJS', 'Formspree'],
     github: 'https://github.com/Sanyu-Gloria22',
     live: '#',
-    image: '/projects/myPortfolio.png',
+    image: '/public/projects/myPortifolio.png',
     featured: false
   }
 ];

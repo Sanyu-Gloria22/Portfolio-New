@@ -887,7 +887,7 @@ section {
 
 /* Light Mode */
 html[data-theme='light'] body {
-  background: #f8f5f6;
+  background: #eee7ea;
   color: #191114;
 }
 
@@ -901,29 +901,29 @@ html[data-theme='light'] ::selection {
 }
 
 html[data-theme='light'] .hero-new {
-  background: linear-gradient(135deg, #fffafa 0%, #f2e6e9 100%);
+  background: linear-gradient(135deg, #f4ecef 0%, #e5d8dd 100%);
 }
 
 html[data-theme='light'] .about-section,
 html[data-theme='light'] .projects-section,
 html[data-theme='light'] .learning-section,
 html[data-theme='light'] .contact-section {
-  background: #ffffff;
+  background: #f1e8ec;
 }
 
 html[data-theme='light'] .techstack-section,
 html[data-theme='light'] .experience-section,
 html[data-theme='light'] .services-section {
-  background: #f8f5f6;
+  background: #e9dee3;
 }
 
 html[data-theme='light'] .testimonial-section {
-  background: linear-gradient(135deg, rgba(128, 0, 32, 0.08) 0%, rgba(165, 42, 42, 0.08) 100%);
+  background: linear-gradient(135deg, rgba(128, 0, 32, 0.13) 0%, rgba(74, 0, 16, 0.1) 100%);
 }
 
 html[data-theme='light'] .footer {
-  background: #ffffff;
-  border-top-color: rgba(128, 0, 32, 0.12);
+  background: #e5d8dd;
+  border-top-color: rgba(128, 0, 32, 0.16);
 }
 
 html[data-theme='light'] .section-header p,
@@ -938,7 +938,7 @@ html[data-theme='light'] .info-item p,
 html[data-theme='light'] .quote-author p,
 html[data-theme='light'] .footer-links a,
 html[data-theme='light'] .footer-social a {
-  color: #5f5559;
+  color: #4f4549;
 }
 
 html[data-theme='light'] .hero-new-title,
@@ -969,9 +969,9 @@ html[data-theme='light'] .service-card,
 html[data-theme='light'] .testimonial-card,
 html[data-theme='light'] .info-item,
 html[data-theme='light'] .contact-form {
-  background: rgba(255, 255, 255, 0.84);
-  border-color: rgba(128, 0, 32, 0.12);
-  box-shadow: 0 12px 30px rgba(25, 17, 20, 0.06);
+  background: rgba(247, 240, 243, 0.92);
+  border-color: rgba(128, 0, 32, 0.18);
+  box-shadow: 0 14px 35px rgba(25, 17, 20, 0.1);
 }
 
 html[data-theme='light'] .tech-card:hover,
@@ -984,7 +984,7 @@ html[data-theme='light'] .form-group textarea:focus {
 html[data-theme='light'] .learning-progress,
 html[data-theme='light'] .form-group input,
 html[data-theme='light'] .form-group textarea {
-  background: #f4edf0;
+  background: #eadfe4;
 }
 
 html[data-theme='light'] .form-group input,
@@ -1008,7 +1008,7 @@ html[data-theme='light'] .footer-bottom {
 }
 
 html[data-theme='light'] .project-links a {
-  background: #ffffff;
+  background: #f8f1f4;
 }
 
 /* Responsive Design */

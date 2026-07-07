@@ -27,7 +27,6 @@ const Footer = () => {
           
           <div className="footer-bottom">
             <p>&copy; 2026 Sanyu Gloria. All rights reserved.</p>
-            <p>Built with <FaHeart style={{ color: '#ff6b6b' }} /> React.js</p>
           </div>
         </div>
       </div>
