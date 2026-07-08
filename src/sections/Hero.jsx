@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaEnvelope, FaDownload } from 'react-icons/fa';
 import myImage from '../assets/images/myImage.png';
 
-const roles = ['Frontend Developer'];
+const roles = ['Frontend Developer', 'UI/UX Designer'];
 
 const Hero = () => {
   const [text, setText] = useState('');
