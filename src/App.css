@@ -1155,3 +1155,278 @@ html[data-theme='light'] .project-links a {
     gap: 12px;
   }
 }
+
+/* Email Notification Toast */
+.email-notification {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #800020 0%, #a52a2a 100%);
+  color: white;
+  padding: 15px 30px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  z-index: 9999;
+  box-shadow: 0 10px 40px rgba(128, 0, 32, 0.4);
+  animation: slideUp 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .email-notification {
+    font-size: 0.85rem;
+    padding: 12px 20px;
+    bottom: 20px;
+    max-width: 90%;
+    text-align: center;
+  }
+}
+
+/* Social Icons with Tooltips */
+.social-icon {
+  color: #fff;
+  font-size: 1.8rem;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.social-icon:hover {
+  color: #800020;
+  background: rgba(128, 0, 32, 0.15);
+  border-color: #800020;
+  transform: translateY(-3px);
+}
+
+.social-icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Tooltip styling */
+.social-tooltip {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  background: #800020;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.social-icon:hover .social-tooltip {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+}
+
+.social-tooltip::after {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid #800020;
+}
+
+/* Email Notification Toast */
+.email-notification {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #800020 0%, #a52a2a 100%);
+  color: white;
+  padding: 15px 30px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  z-index: 9999;
+  box-shadow: 0 10px 40px rgba(128, 0, 32, 0.4);
+  animation: slideUp 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.3rem;
+  }
+  
+  .social-tooltip {
+    font-size: 0.6rem;
+    padding: 3px 8px;
+  }
+
+  .email-notification {
+    font-size: 0.85rem;
+    padding: 12px 20px;
+    bottom: 20px;
+    max-width: 90%;
+    text-align: center;
+  }
+}
+
+/* Social Icons with Tooltips */
+.social-icon {
+  color: #fff;
+  font-size: 1.8rem;
+  transition: all 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.social-icon:hover {
+  color: #800020;
+  background: rgba(128, 0, 32, 0.15);
+  border-color: #800020;
+  transform: translateY(-3px);
+}
+
+.social-icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-tooltip {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  background: #800020;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 0.7rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.social-icon:hover .social-tooltip {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+}
+
+.social-tooltip::after {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-bottom: 5px solid #800020;
+}
+
+.email-notification {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #800020 0%, #a52a2a 100%);
+  color: white;
+  padding: 15px 30px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  z-index: 9999;
+  box-shadow: 0 10px 40px rgba(128, 0, 32, 0.4);
+  animation: slideUp 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .social-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.3rem;
+  }
+  
+  .social-tooltip {
+    font-size: 0.6rem;
+    padding: 3px 8px;
+  }
+
+  .email-notification {
+    font-size: 0.85rem;
+    padding: 12px 20px;
+    bottom: 20px;
+    max-width: 90%;
+    text-align: center;
+  }
+}
