@@ -47,7 +47,7 @@ const Hero = () => {
 
   const handleDownloadCV = () => {
     const link = document.createElement('a');
-    link.href = '/Gloria_Sanyu_CV.pdf';
+    link.href = '/gloria_sanyu_cv.pdf';
     link.download = 'Gloria_Sanyu_CV.pdf';
     link.target = '_blank';
     document.body.appendChild(link);
