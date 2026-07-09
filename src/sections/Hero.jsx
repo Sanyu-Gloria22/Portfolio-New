@@ -5,7 +5,6 @@ import myImage from '../assets/images/myImage.png';
 
 const roles = ['Frontend Developer', 'UI/UX Designer'];
 
-// Fix this to your real address (previous version had a typo: two "@" symbols)
 const EMAIL = 'sanyugloria243@gmail.com';
 
 const Hero = () => {

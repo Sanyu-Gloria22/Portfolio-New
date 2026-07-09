@@ -44,12 +44,12 @@ const projects = [
   },
   {
     id: 5,
-    title: 'Portfolio Website 2025',
+    title: 'Portfolio Website 2026',
     description: 'Modern, responsive portfolio website showcasing my work, skills, and experience as a frontend developer with smooth animations and glassmorphism effects.',
     technologies: ['React', 'Framer Motion', 'CSS3', 'EmailJS', 'Formspree'],
     github: 'https://github.com/Sanyu-Gloria22/Portfolio-New',
     live: '#',
-    image: '/public/projects/myPortifolio.png',
+    image: '/projects/myPortifolio.png',
     featured: false
   }
 ];
