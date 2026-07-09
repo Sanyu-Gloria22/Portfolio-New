@@ -1,16 +1,41 @@
-# React + Vite
+# Sanyu Gloria Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal portfolio website. This project showcases my skills, experience, and the applications I have built as a Frontend Developer.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive design
+- Smooth animations
+- About Me section
+- Skills showcase
+- Featured projects
+- Contact section
+- Downloadable CV
 
-## React Compiler
+## 🛠️ Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- HTML
+- CSS
+- Bootstrap
+- Framer Motion
 
-## Expanding the ESLint configuration
+## 🌐 Live Demo
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Coming soon.
+
+## 📸 Preview
+
+(Screenshots will be added after deployment.)
+
+## 👩‍💻 About Me
+
+I am a Frontend Developer/ UI/UX Designer passionate about building responsive, user-friendly web applications and continuously improving my skills through real-world projects.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/Sanyu-Gloria22
+- LinkedIn: (https://www.linkedin.com/in/sanyu-gloria/)
+- Email: (sanyugloria243@gmail.com)
