@@ -3,16 +3,6 @@ import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 
 const projects = [
   {
-    id: 1,
-    title: 'Amani Care AI',
-    description: 'AI-powered women\'s health companion winning 1st place at the Africa\'s Talking Women in Tech Hackathon. Leverages USSD/SMS APIs and DeepSeek AI to provide personalized health guidance for women at every life stage.',
-    technologies: ['AI', 'USSD', 'SMS API', 'DeepSeek', 'Africa\'s Talking'],
-    github: 'https://github.com/Sanyu-Gloria22',
-    live: 'https://amanicare-every-woman.lovable.app/',
-    image: '/projects/AmaniHealthCare.png',
-    featured: true
-  },
-  {
     id: 2,
     title: 'My Grocery Buddy',
     description: 'Full-stack grocery shopping list web application that helps users create, organize, and manage shopping lists with cost estimation and purchase tracking features.',
