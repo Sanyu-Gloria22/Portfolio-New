@@ -54,7 +54,7 @@ const About = () => {
             
             <div className="about-stats">
               <div className="stat">
-                <h3>5+</h3>
+                <h3>4+</h3>
                 <p>Projects Completed</p>
               </div>
               <div className="stat">
