@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio website. This project showcases my skills, experience, and the applications I have built as a Frontend Developer.
 
-## ✨ Features
+## Features
 
 - Responsive design
 - Smooth animations
@@ -12,7 +12,7 @@ Welcome to my personal portfolio website. This project showcases my skills, expe
 - Contact section
 - Downloadable CV
 
-## 🛠️ Built With
+## Built With
 
 - React
 - Vite
@@ -22,19 +22,19 @@ Welcome to my personal portfolio website. This project showcases my skills, expe
 - Bootstrap
 - Framer Motion
 
-## 🌐 Live Demo
+## Live Demo
 
 Coming soon.
 
-## 📸 Preview
+## Preview
 
 (Screenshots will be added after deployment.)
 
-## 👩‍💻 About Me
+## About Me
 
 I am a Frontend Developer/ UI/UX Designer passionate about building responsive, user-friendly web applications and continuously improving my skills through real-world projects.
 
-## 📫 Connect With Me
+## Connect With Me
 
 - GitHub: https://github.com/Sanyu-Gloria22
 - LinkedIn: (https://www.linkedin.com/in/sanyu-gloria/)
