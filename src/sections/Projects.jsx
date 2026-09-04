@@ -34,14 +34,26 @@ const projects = [
   },
   {
     id: 5,
-    title: 'Portfolio Website 2026',
+    title: 'Portfolio Website ',
     description: 'Modern, responsive portfolio website showcasing my work, skills, and experience as a frontend developer with smooth animations and glassmorphism effects.',
     technologies: ['React', 'Framer Motion', 'CSS3', 'EmailJS', 'Formspree'],
     github: 'https://github.com/Sanyu-Gloria22/Portfolio-New',
     live: '#',
     image: '/projects/myPortifolio.png',
     featured: false
+  },
+
+  {
+    id: 5,
+    title: 'SORA | Luxury Cosmetics E-Commerce Website',
+    description: 'SORA | Luxury Cosmetics is a modern luxury cosmetics e-commerce website designed to deliver an elegant, immersive, and engaging beauty shopping experience, with a strong focus on premium visual design, product discovery, and responsive user experience.',
+    technologies: ['HTML', 'JavaScript', 'CSS3'],
+    github: 'https://github.com/Sanyu-Gloria22/E-commerce_Cosmetics-',
+    live: 'https://e-commerce-cosmetics-gold.vercel.app/',
+    image: '/projects/sora.png',
+    featured: false
   }
+
 ];
 
 const Projects = () => {
